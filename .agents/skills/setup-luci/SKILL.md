@@ -1,5 +1,5 @@
 ---
-name: setup_luci
+name: setup-luci
 description: prepares the environment for working within the luci repo
 ---
 
